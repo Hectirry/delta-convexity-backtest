@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.pytest_cache/
+.coverage
+htmlcov/
+dist/
+build/
+.venv/
+venv/
+.ruff_cache/
+
+# Env
+.env
+.env.local
+
+# Data cache (raw Binance/Bybit klines)
+data/cache/
+*.parquet
+
+# Results (output dir; also lives outside repo)
+results/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+*.swp
